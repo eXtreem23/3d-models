@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<model xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06" unit="millimeter" xml:lang="en-US" requiredextensions="p" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021">
+ <metadata name="Application">BambuStudio-02.03.01.51</metadata>
+ <metadata name="BambuStudio:3mfVersion">1</metadata>
+ <metadata name="Copyright" />
+ <metadata name="CreationDate">2025-12-26</metadata>
+ <metadata name="Description">&amp;lt;p&amp;gt;Check out the GridFinity version &amp;lt;a target=&amp;#34;_blank&amp;#34; rel=&amp;#34;noopener noreferrer ugc&amp;#34; href=&amp;#34;https://makerworld.com/en/models/2676608-gridfinity-large-battery-storage-tray&amp;#34;&amp;gt;here!&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;&amp;amp;nbsp;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Large Battery Storage Tray, it can hold the following batteries:&amp;lt;/p&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;li&amp;gt;44x AA&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;41x AAA&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;9x 9V&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;33x CR2032 / CR2025&amp;lt;/li&amp;gt;&amp;lt;/ul&amp;gt;&amp;lt;p&amp;gt;&amp;amp;nbsp;&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;Uploaded a smaller version for smaller printers (Bambu A1 Mini)&amp;lt;/p&amp;gt;&amp;lt;ul&amp;gt;&amp;lt;li&amp;gt;40x AA&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;39x AA&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;8x 9V&amp;lt;/li&amp;gt;&amp;lt;li&amp;gt;33x CR2032 / CR2025&amp;lt;/li&amp;gt;&amp;lt;/ul&amp;gt;&amp;lt;p&amp;gt;&amp;amp;nbsp;&amp;lt;/p&amp;gt;&amp;lt;boostme&amp;gt;&amp;lt;boosttitle&amp;gt;Boost Me&amp;lt;/boosttitle&amp;gt;&amp;lt;boostcontent&amp;gt;If you enjoy this model, your support is much appreciated!&amp;lt;/boostcontent&amp;gt;&amp;lt;/boostme&amp;gt;</metadata>
+ <metadata name="Designer">ThatAlienDan</metadata>
+ <metadata name="DesignerCover">2025-12-27_7a07ed1522342.jpg</metadata>
+ <metadata name="DesignerUserId">4254570271</metadata>
+ <metadata name="License">MakerWorld Exclusive License</metadata>
+ <metadata name="ModificationDate">2025-12-26</metadata>
+ <metadata name="Origin">original</metadata>
+ <metadata name="Title">Large Battery Storage Tray</metadata>
+ <resources>
+  <object id="2" p:UUID="00000001-61cb-4c03-9d28-80fed5dfa1dc" type="model">
+   <components>
+    <component p:path="/3D/Objects/object_1.model" objectid="1" p:UUID="00010000-b206-40ff-9872-83e8017abed1" transform="1 0 0 0 1 0 0 0 1 0 0 0" />
+   </components>
+  </object>
+ </resources>
+ <build p:UUID="2c7c17d8-22b5-4d84-8835-1976022ea369">
+  <item objectid="2" p:UUID="00000002-b1ec-4553-aec9-835e5b724bb4" transform="-9.9579925e-17 -1 0 1 -9.9579925e-17 0 0 0 1 128 128 11" printable="1" />
+ </build>
+<metadata name="CopyRight">[]</metadata><metadata name="ProfileTitle">Battery Holder Regular</metadata><metadata name="ProfileCover">2025-12-27_7a07ed1522342.jpg</metadata><metadata name="ProfileUserId">4254570271</metadata><metadata name="ProfileUserName">ThatAlienDan</metadata><metadata name="DesignRegion">US</metadata><metadata name="DesignModelId">USc270d30c6ffe96</metadata><metadata name="DesignProfileId">538897739</metadata><metadata name="ProfileDescription">&amp;lt;p&amp;gt;0.22mm layer, 2 walls, 10% infill&amp;lt;/p&amp;gt;</metadata></model>
